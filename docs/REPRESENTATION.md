@@ -38,4 +38,3 @@ python localization/privacy_objective.py
 
 The release includes a reference implementation of the published loss and alternating update. It exercises global and calibration steps on synthetic minibatches at both resolutions. `PrivacyUpdate.step` accepts zero-based grid and device labels. During adaptation, pass the calibration rows first and append a balanced replay minibatch.
 
-The original block assignment manifest, privacy-trained checkpoints and end-to-end probe harness are outside this release. The table above transcribes the paper. The synthetic check only tests the implementation. The archived lighting locators use a separate protocol.
