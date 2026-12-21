@@ -1,0 +1,68 @@
+{
+  "revision": "50f9731133db8172f98f8d60844f10174e3d035f",
+  "profile": "row2-v1",
+  "bands": {
+    "40": {
+      "frames": 2157,
+      "captures": 12,
+      "cells": 9,
+      "global": {
+        "balanced_accuracy": 0.5793500471230562,
+        "confusion_matrix": [
+          [
+            445,
+            211
+          ],
+          [
+            780,
+            721
+          ]
+        ]
+      },
+      "calibrated": {
+        "balanced_accuracy": 0.6044364732454787,
+        "confusion_matrix": [
+          [
+            276,
+            380
+          ],
+          [
+            318,
+            1183
+          ]
+        ]
+      }
+    },
+    "80": {
+      "frames": 3195,
+      "captures": 16,
+      "cells": 13,
+      "global": {
+        "balanced_accuracy": 0.6504337393872277,
+        "confusion_matrix": [
+          [
+            915,
+            345
+          ],
+          [
+            823,
+            1112
+          ]
+        ]
+      },
+      "calibrated": {
+        "balanced_accuracy": 0.6677740863787376,
+        "confusion_matrix": [
+          [
+            764,
+            496
+          ],
+          [
+            524,
+            1411
+          ]
+        ]
+      }
+    }
+  }
+}

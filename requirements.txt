@@ -1,0 +1,8 @@
+# Tested together on Python 3.12
+numpy==1.26.4
+scipy==1.14.1
+scikit-learn==1.5.2
+matplotlib==3.9.4
+torch==2.8.0
+safetensors==0.6.2
+huggingface_hub==1.8.0

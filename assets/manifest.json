@@ -1,0 +1,1843 @@
+{
+  "version": 1,
+  "captures": [
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_1.npz",
+      "bytes": 5595082,
+      "sha256": "f2d85ff84bab97c3248b060910c4d47698f34b528076c3883fffd74a523103d4",
+      "band": 40,
+      "device": "ipad",
+      "grid": 1,
+      "kind": "loc",
+      "frames": 4371
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_10.npz",
+      "bytes": 6960505,
+      "sha256": "5724f817b08b916a171fd80df41dd61f6e62f5fdaac31f24e5a51ccafc192381",
+      "band": 40,
+      "device": "ipad",
+      "grid": 10,
+      "kind": "loc",
+      "frames": 5022
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_11.npz",
+      "bytes": 8478739,
+      "sha256": "25b5cc3bba982f3867cc80ff5dbbaf1c7fc0a67f969817d2eb14e681e1418a2d",
+      "band": 40,
+      "device": "ipad",
+      "grid": 11,
+      "kind": "loc",
+      "frames": 4934
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_12.npz",
+      "bytes": 8597802,
+      "sha256": "3f9f96d5a1cc49f1160cdbe7d47ed88e6f96f26860e36d88c06fad04e1f9fe7c",
+      "band": 40,
+      "device": "ipad",
+      "grid": 12,
+      "kind": "loc",
+      "frames": 4835
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_13.npz",
+      "bytes": 6330382,
+      "sha256": "a18bcc11ea237c74742f2ca700c06c961ead4371e50a286a7ac6a5f90373009b",
+      "band": 40,
+      "device": "ipad",
+      "grid": 13,
+      "kind": "loc",
+      "frames": 4685
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_14.npz",
+      "bytes": 5706643,
+      "sha256": "4e9467af1c05d6a35804b1f62fb86e8f35860098c0c24b56835c1f74cf3c6485",
+      "band": 40,
+      "device": "ipad",
+      "grid": 14,
+      "kind": "loc",
+      "frames": 4496
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_15.npz",
+      "bytes": 6013275,
+      "sha256": "488137320f33c5a217942d1f7e9dbda2266c5a335cd318cf8fe9d17f4a9396f2",
+      "band": 40,
+      "device": "ipad",
+      "grid": 15,
+      "kind": "loc",
+      "frames": 4709
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_16.npz",
+      "bytes": 5982269,
+      "sha256": "900647e99d932b37ef64003406cca71b0e96ee9fca4891a8c5aa2bc2f0fbc137",
+      "band": 40,
+      "device": "ipad",
+      "grid": 16,
+      "kind": "loc",
+      "frames": 4291
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_17.npz",
+      "bytes": 6725566,
+      "sha256": "e3d6335569f9b8c651ae4c72a020121edad6cbf13e573a2507b1b84aa59217d1",
+      "band": 40,
+      "device": "ipad",
+      "grid": 17,
+      "kind": "loc",
+      "frames": 4616
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_18.npz",
+      "bytes": 6731760,
+      "sha256": "e0dbd8e07ffe8c0a15c7c326431e4f6703475443c5f1fd5401a0263844cf840b",
+      "band": 40,
+      "device": "ipad",
+      "grid": 18,
+      "kind": "loc",
+      "frames": 4543
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_19.npz",
+      "bytes": 5373031,
+      "sha256": "652a328d2b02cf10729f404ae0b599356e793faeeb6abd8e0a5088a9c0509b75",
+      "band": 40,
+      "device": "ipad",
+      "grid": 19,
+      "kind": "loc",
+      "frames": 3919
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_2.npz",
+      "bytes": 6539914,
+      "sha256": "944159034017ae79c8f4c8f4c2ca4f594a99f3aa16a8969165b50a7b9a31d8a7",
+      "band": 40,
+      "device": "ipad",
+      "grid": 2,
+      "kind": "loc",
+      "frames": 4886
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_20.npz",
+      "bytes": 7492056,
+      "sha256": "f22c9a82ece55742e04a2286e79784a345017d446ead2bb7c6c9c9b91e438c22",
+      "band": 40,
+      "device": "ipad",
+      "grid": 20,
+      "kind": "loc",
+      "frames": 5227
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_21.npz",
+      "bytes": 8040906,
+      "sha256": "483788de2193ed1a95b84887ab71b3a464137063bd5193e918a049244bc8d396",
+      "band": 40,
+      "device": "ipad",
+      "grid": 21,
+      "kind": "loc",
+      "frames": 5347
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_22.npz",
+      "bytes": 5515588,
+      "sha256": "57efb8b70925f9817fe5efae14c782e87c827b0d53a46303b5f48fe58f6398dd",
+      "band": 40,
+      "device": "ipad",
+      "grid": 22,
+      "kind": "loc",
+      "frames": 4198
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_23.npz",
+      "bytes": 8201474,
+      "sha256": "026d52b18f922ca8945d958a8ea139f85b119be62d6eece6781d4f947021ebc8",
+      "band": 40,
+      "device": "ipad",
+      "grid": 23,
+      "kind": "loc",
+      "frames": 5431
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_24.npz",
+      "bytes": 8139672,
+      "sha256": "c051b10c90af35dcefbe8250abe186f761c5b83140cda63e745475b3e0ba2656",
+      "band": 40,
+      "device": "ipad",
+      "grid": 24,
+      "kind": "loc",
+      "frames": 5638
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_25.npz",
+      "bytes": 6127347,
+      "sha256": "e74b9b96c9b7baf489616d61dd6c13b3ecbff24ff9077867410625d4e1cbe112",
+      "band": 40,
+      "device": "ipad",
+      "grid": 25,
+      "kind": "loc",
+      "frames": 4233
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_3.npz",
+      "bytes": 5027414,
+      "sha256": "2905dd9cde57d73e6e0e457e866a4bb8288422d3bf28c3f98f2a0a9df859401d",
+      "band": 40,
+      "device": "ipad",
+      "grid": 3,
+      "kind": "loc",
+      "frames": 3529
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_4.npz",
+      "bytes": 7213731,
+      "sha256": "50830d2a82eaa10b514bdf8940196e245bb4e2f2db4f447143e75576435885c3",
+      "band": 40,
+      "device": "ipad",
+      "grid": 4,
+      "kind": "loc",
+      "frames": 4618
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_5.npz",
+      "bytes": 7647745,
+      "sha256": "c324d32015a2a5ae7da251c939de69c389479744224f9724203f2bef84e86ce0",
+      "band": 40,
+      "device": "ipad",
+      "grid": 5,
+      "kind": "loc",
+      "frames": 5137
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_6.npz",
+      "bytes": 9285433,
+      "sha256": "9288b1c5cd8c3737d922d028a3eed942a0b265c0cb0f5229fa98f88df08b3940",
+      "band": 40,
+      "device": "ipad",
+      "grid": 6,
+      "kind": "loc",
+      "frames": 5222
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_7.npz",
+      "bytes": 7754501,
+      "sha256": "10cc6d0ed40797378121926b9defa982c7b62dd80445568864b02a12d1acf86f",
+      "band": 40,
+      "device": "ipad",
+      "grid": 7,
+      "kind": "loc",
+      "frames": 4763
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_8.npz",
+      "bytes": 6588994,
+      "sha256": "3c76f608d587498241089704e84ea5cf3332b841f394e0cb79f06c3d447852b5",
+      "band": 40,
+      "device": "ipad",
+      "grid": 8,
+      "kind": "loc",
+      "frames": 4329
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_Loc_9.npz",
+      "bytes": 7237265,
+      "sha256": "4b663c2891743b3a61469a4ad672263d83b375f6fd0809961f20ca7456d66b08",
+      "band": 40,
+      "device": "ipad",
+      "grid": 9,
+      "kind": "loc",
+      "frames": 5282
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_test_12.npz",
+      "bytes": 419014,
+      "sha256": "655033219c09f4525f1f61c3872231bf6939d4248ea52c13b682d9418d8d14ac",
+      "band": 40,
+      "device": "ipad",
+      "grid": 12,
+      "kind": "test",
+      "frames": 298
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_test_13.npz",
+      "bytes": 261001,
+      "sha256": "ef6ad5bc936639ea4d9d24397c62d8d779d628a9bb878bd7c16862340cea7b65",
+      "band": 40,
+      "device": "ipad",
+      "grid": 13,
+      "kind": "test",
+      "frames": 180
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_test_15.npz",
+      "bytes": 530166,
+      "sha256": "36163f5597773933109441347c847b8b7ffe8585c86dc4a6a484caf50a29f56d",
+      "band": 40,
+      "device": "ipad",
+      "grid": 15,
+      "kind": "test",
+      "frames": 358
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_test_21.npz",
+      "bytes": 322264,
+      "sha256": "96d90f17e19ec278f38f0810ed4ad4afa7d41e0c04347e6248d5743d21add247",
+      "band": 40,
+      "device": "ipad",
+      "grid": 21,
+      "kind": "test",
+      "frames": 253
+    },
+    {
+      "path": "bfm_dataset_40MHz/2A/0524_2A_test_9.npz",
+      "bytes": 177578,
+      "sha256": "e8e3c915dbd52258493567abf1707946aa0dc738fda7112a46ded02a473455eb",
+      "band": 40,
+      "device": "ipad",
+      "grid": 9,
+      "kind": "test",
+      "frames": 125
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_1.npz",
+      "bytes": 2519977,
+      "sha256": "857c5ae84a2c295b348fa2ef188ba33dcdba60c7da8c85e5284d244deefd670b",
+      "band": 40,
+      "device": "laptop",
+      "grid": 1,
+      "kind": "loc",
+      "frames": 2147
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_10.npz",
+      "bytes": 4001244,
+      "sha256": "4eb791a8fdbceb37f2cf4fbdc6f9c691fa3b92e4edf5c339849857d7c14d176b",
+      "band": 40,
+      "device": "laptop",
+      "grid": 10,
+      "kind": "loc",
+      "frames": 2484
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_11.npz",
+      "bytes": 7822060,
+      "sha256": "aae957ecaa8aa2aa2fcab761a831b2541d8fc0ff528c1f0ad0eb1b87024ba90b",
+      "band": 40,
+      "device": "laptop",
+      "grid": 11,
+      "kind": "loc",
+      "frames": 3964
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_12.npz",
+      "bytes": 7850672,
+      "sha256": "fee4373be8ba46e6af6c92806311886c382c3308dfdd06cd269021c5a3f6342f",
+      "band": 40,
+      "device": "laptop",
+      "grid": 12,
+      "kind": "loc",
+      "frames": 3803
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_13.npz",
+      "bytes": 6161309,
+      "sha256": "bfe6237943c3ddf560193d5ec33294e1160a3397a68acf443e9d3117ebb64b2e",
+      "band": 40,
+      "device": "laptop",
+      "grid": 13,
+      "kind": "loc",
+      "frames": 3423
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_14.npz",
+      "bytes": 5784962,
+      "sha256": "826b879c3b946afb5786ca4decb748aa4804a7beae29c3109163d89d1baaa1bc",
+      "band": 40,
+      "device": "laptop",
+      "grid": 14,
+      "kind": "loc",
+      "frames": 3249
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_15.npz",
+      "bytes": 6121997,
+      "sha256": "c637883a04a70448205503352a03eef1ef8f44274ef128f96c5a78276871dcb3",
+      "band": 40,
+      "device": "laptop",
+      "grid": 15,
+      "kind": "loc",
+      "frames": 3473
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_16.npz",
+      "bytes": 7915847,
+      "sha256": "fd25c176b1c5b68f799df0a597b7e3716b147a2153ccad7f1e0405eba1d33441",
+      "band": 40,
+      "device": "laptop",
+      "grid": 16,
+      "kind": "loc",
+      "frames": 4022
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_17.npz",
+      "bytes": 5711382,
+      "sha256": "c9552213318fd70634dae9b07d637659e1b5fc852cc03a2b8aedaca7f4f18f94",
+      "band": 40,
+      "device": "laptop",
+      "grid": 17,
+      "kind": "loc",
+      "frames": 3115
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_18.npz",
+      "bytes": 6320236,
+      "sha256": "b5f04b954a7cfd279930a85b7b7958f6e7131d50258f3dfe29ffc57a0e4eb499",
+      "band": 40,
+      "device": "laptop",
+      "grid": 18,
+      "kind": "loc",
+      "frames": 3632
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_19.npz",
+      "bytes": 6176762,
+      "sha256": "d4318c0c21acdb7d790c519534cad33616e363b43bd6b44fa6f5f283557b2b7d",
+      "band": 40,
+      "device": "laptop",
+      "grid": 19,
+      "kind": "loc",
+      "frames": 3415
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_2.npz",
+      "bytes": 2868095,
+      "sha256": "8eb826fba6cd309cdeddfb9daf1f4df6abf194ced15a0890f6fb5ce33f02eeb3",
+      "band": 40,
+      "device": "laptop",
+      "grid": 2,
+      "kind": "loc",
+      "frames": 1893
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_20.npz",
+      "bytes": 6330309,
+      "sha256": "66edc36207af8b952e77e69a9607d46cfd3dee60df9adaf21f2727e8448d636b",
+      "band": 40,
+      "device": "laptop",
+      "grid": 20,
+      "kind": "loc",
+      "frames": 3294
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_21.npz",
+      "bytes": 8000177,
+      "sha256": "bba887697702bb7e6cf42c6cab7b4928b96258f3c404342df608f029642d6aa4",
+      "band": 40,
+      "device": "laptop",
+      "grid": 21,
+      "kind": "loc",
+      "frames": 3940
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_22.npz",
+      "bytes": 6746024,
+      "sha256": "75a67ea098f2271df88e0c15316d92777ac5d65b4358edf939e4e493f78cc63e",
+      "band": 40,
+      "device": "laptop",
+      "grid": 22,
+      "kind": "loc",
+      "frames": 3364
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_23.npz",
+      "bytes": 6446457,
+      "sha256": "4060495054669d8d9c0a6d3d25ef1bd24a52e7be1571a9f06319d646c7221ac6",
+      "band": 40,
+      "device": "laptop",
+      "grid": 23,
+      "kind": "loc",
+      "frames": 3318
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_24.npz",
+      "bytes": 6669412,
+      "sha256": "059d7ceb42406d89c1ad5395a2646fa6b0d96fc51708333f6e65278922c4400c",
+      "band": 40,
+      "device": "laptop",
+      "grid": 24,
+      "kind": "loc",
+      "frames": 3510
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_25.npz",
+      "bytes": 7318013,
+      "sha256": "5a889ba43382c8548fc24bc9d7545d65b64707804546a901909b7285af1833b8",
+      "band": 40,
+      "device": "laptop",
+      "grid": 25,
+      "kind": "loc",
+      "frames": 3842
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_3.npz",
+      "bytes": 5824700,
+      "sha256": "ed1d2bea7723f9f6ac7187ce5ae48206f2547dd162f68bebed5c2709479bb803",
+      "band": 40,
+      "device": "laptop",
+      "grid": 3,
+      "kind": "loc",
+      "frames": 3623
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_4.npz",
+      "bytes": 5399684,
+      "sha256": "41f411cb354a33d4ac42d9c05440361a8b0962fa582dabc5f65e56fd6d55a01d",
+      "band": 40,
+      "device": "laptop",
+      "grid": 4,
+      "kind": "loc",
+      "frames": 3037
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_5.npz",
+      "bytes": 5851159,
+      "sha256": "f52a03e3df18b292477dc804fa436b43bf0a2959230b2bbd27e3f4e4e7adebde",
+      "band": 40,
+      "device": "laptop",
+      "grid": 5,
+      "kind": "loc",
+      "frames": 3431
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_6.npz",
+      "bytes": 7014595,
+      "sha256": "0dcb25d4c25054e8222c9e1d0c40ee89f21c21d9ee37ec440d23c475ab1790a2",
+      "band": 40,
+      "device": "laptop",
+      "grid": 6,
+      "kind": "loc",
+      "frames": 3872
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_7.npz",
+      "bytes": 3444288,
+      "sha256": "ee58f9e1ea706dda5ef83b11096ae15ba5dbdfab71493e7d6e43a40a6734a6ed",
+      "band": 40,
+      "device": "laptop",
+      "grid": 7,
+      "kind": "loc",
+      "frames": 2412
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_8.npz",
+      "bytes": 3931875,
+      "sha256": "1319350f793686f0a53da26a8be33dcc530aefa1602785f7ef707ee300b15a53",
+      "band": 40,
+      "device": "laptop",
+      "grid": 8,
+      "kind": "loc",
+      "frames": 2781
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_Loc_9.npz",
+      "bytes": 4727292,
+      "sha256": "428676421665be47b7465c651918c3f50f7176ff34a272a5afcce2874b0f001c",
+      "band": 40,
+      "device": "laptop",
+      "grid": 9,
+      "kind": "loc",
+      "frames": 2800
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_test_13.npz",
+      "bytes": 162861,
+      "sha256": "72cfa3e13556769d85ea593c8f53d2a7412287f43b1e3aaa453796a3ea9ad521",
+      "band": 40,
+      "device": "laptop",
+      "grid": 13,
+      "kind": "test",
+      "frames": 92
+    },
+    {
+      "path": "bfm_dataset_40MHz/75/0426_75_test_5.npz",
+      "bytes": 442779,
+      "sha256": "006e9f5a876723f755841c45cecb0b480327d907797b250ae315c6010e9c7a78",
+      "band": 40,
+      "device": "laptop",
+      "grid": 5,
+      "kind": "test",
+      "frames": 227
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_1.npz",
+      "bytes": 572771,
+      "sha256": "76a78cb5e4d85be9f9b5867ee2e72614f165fd08b826fe0f3905fa8f08ae873d",
+      "band": 40,
+      "device": "phone",
+      "grid": 1,
+      "kind": "loc",
+      "frames": 2002
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_10.npz",
+      "bytes": 1094698,
+      "sha256": "731a45afcd58c7a9000a675a3d4dafce0afeb4dd024c47ab7d38271fc8b616ce",
+      "band": 40,
+      "device": "phone",
+      "grid": 10,
+      "kind": "loc",
+      "frames": 2201
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_11.npz",
+      "bytes": 1315944,
+      "sha256": "c80fad11b1ba978431174469c8fce9a9b9179a1a83c21c363997af494f27d3d3",
+      "band": 40,
+      "device": "phone",
+      "grid": 11,
+      "kind": "loc",
+      "frames": 3405
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_12.npz",
+      "bytes": 1129886,
+      "sha256": "7ffc3bf63161ddaa9c293775b02799449a3916e4339333a965e3ff1782a38473",
+      "band": 40,
+      "device": "phone",
+      "grid": 12,
+      "kind": "loc",
+      "frames": 2588
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_13.npz",
+      "bytes": 939411,
+      "sha256": "182a0d38817b56d22c7a029198e47722f95d80e04c012a1ffb5e078695a4805b",
+      "band": 40,
+      "device": "phone",
+      "grid": 13,
+      "kind": "loc",
+      "frames": 2096
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_14.npz",
+      "bytes": 1478884,
+      "sha256": "ec3f6c9db5107ceef823ffed4772a62703513c729fb25173c239b5977084b8c8",
+      "band": 40,
+      "device": "phone",
+      "grid": 14,
+      "kind": "loc",
+      "frames": 2426
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_15.npz",
+      "bytes": 1077242,
+      "sha256": "0547339b34d5dd373c88df74b287f4a9b74839ab4413732ec0816f4dc5140dae",
+      "band": 40,
+      "device": "phone",
+      "grid": 15,
+      "kind": "loc",
+      "frames": 2275
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_16.npz",
+      "bytes": 1125108,
+      "sha256": "7ab0eb20e8f44fdc2e6d92e06c48c30e7a65caa1633b1b312ac45c03b02ea45e",
+      "band": 40,
+      "device": "phone",
+      "grid": 16,
+      "kind": "loc",
+      "frames": 2141
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_17.npz",
+      "bytes": 1064503,
+      "sha256": "8631321d2ed88e9f1c7c8494f94f4560ed21ad875d34ca4a380760fb33e17bd7",
+      "band": 40,
+      "device": "phone",
+      "grid": 17,
+      "kind": "loc",
+      "frames": 2065
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_18.npz",
+      "bytes": 646995,
+      "sha256": "08f3f620af1ab48e214a72d608275f195f02a0864f146f83e6d0d99bf0c6b5fc",
+      "band": 40,
+      "device": "phone",
+      "grid": 18,
+      "kind": "loc",
+      "frames": 1390
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_19.npz",
+      "bytes": 806710,
+      "sha256": "e69d1c1a86cdd4c2966bfc667e806bf6f49072169c4050e5745f545994f94132",
+      "band": 40,
+      "device": "phone",
+      "grid": 19,
+      "kind": "loc",
+      "frames": 1650
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_2.npz",
+      "bytes": 611051,
+      "sha256": "4cff710a29797dc81fb5e0df6805e7c7f44996c2d1b177d83421a6d9ad266e4b",
+      "band": 40,
+      "device": "phone",
+      "grid": 2,
+      "kind": "loc",
+      "frames": 1728
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_20.npz",
+      "bytes": 1175933,
+      "sha256": "7dcda5d74e6513b082f9ffe0b0ab8587dc5ed1ad43260eb20ad868b9faf6ecc1",
+      "band": 40,
+      "device": "phone",
+      "grid": 20,
+      "kind": "loc",
+      "frames": 1659
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_21.npz",
+      "bytes": 830236,
+      "sha256": "f3a4db16d3a70bbd3e8f51ab775b42aa833c0f7f5e08583988e914d2350d0c6f",
+      "band": 40,
+      "device": "phone",
+      "grid": 21,
+      "kind": "loc",
+      "frames": 1763
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_22.npz",
+      "bytes": 726647,
+      "sha256": "c3e1077cf7c586d216b1b6c19336992061f1d82240864a97cc45e1a6003c5f50",
+      "band": 40,
+      "device": "phone",
+      "grid": 22,
+      "kind": "loc",
+      "frames": 1812
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_23.npz",
+      "bytes": 896719,
+      "sha256": "efc320e6dbf918db88daf361cb411bf82590001b198ab52d325a3e6cdd37747e",
+      "band": 40,
+      "device": "phone",
+      "grid": 23,
+      "kind": "loc",
+      "frames": 2126
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_24.npz",
+      "bytes": 353092,
+      "sha256": "2a477ef79d367e1d8355df4f3bb0385710f82ae63d32c307e286e3c7713c8947",
+      "band": 40,
+      "device": "phone",
+      "grid": 24,
+      "kind": "loc",
+      "frames": 996
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_25.npz",
+      "bytes": 720654,
+      "sha256": "379ea1ae469e5784798f6ccbc7bc1c886d606e04b038928becc545813a99aadb",
+      "band": 40,
+      "device": "phone",
+      "grid": 25,
+      "kind": "loc",
+      "frames": 1166
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_3.npz",
+      "bytes": 998371,
+      "sha256": "8213c892704a4c2a72e75c1e5eb73dbf63b790c2b8aeb0f1e6510089d28cba0c",
+      "band": 40,
+      "device": "phone",
+      "grid": 3,
+      "kind": "loc",
+      "frames": 1687
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_4.npz",
+      "bytes": 1352342,
+      "sha256": "ce8cac56226a96f06ed79c8c75e44ae0e86aa5d48bde74cdfcff9a217cdb04b9",
+      "band": 40,
+      "device": "phone",
+      "grid": 4,
+      "kind": "loc",
+      "frames": 2014
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_5.npz",
+      "bytes": 1447227,
+      "sha256": "accd1d7402498b5c28a4ff41eec68360d3706c804932945ee4bd067ebc734f6d",
+      "band": 40,
+      "device": "phone",
+      "grid": 5,
+      "kind": "loc",
+      "frames": 2289
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_6.npz",
+      "bytes": 1083378,
+      "sha256": "55f22df030b3320155fc0135c74b975a82b8d295af5fb4350f3f3c126ae0667f",
+      "band": 40,
+      "device": "phone",
+      "grid": 6,
+      "kind": "loc",
+      "frames": 2625
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_7.npz",
+      "bytes": 1162124,
+      "sha256": "3bbe596ccdba74e85cb964df18a29407e789d8a0b002dc23a1e07e310ac93f88",
+      "band": 40,
+      "device": "phone",
+      "grid": 7,
+      "kind": "loc",
+      "frames": 2294
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_8.npz",
+      "bytes": 1284266,
+      "sha256": "f8db0decb07e37108532bb814ce091dd5ef91a6d3a9750d029453638302c9cfb",
+      "band": 40,
+      "device": "phone",
+      "grid": 8,
+      "kind": "loc",
+      "frames": 2634
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_Loc_9.npz",
+      "bytes": 1324399,
+      "sha256": "19a03e0a138bd8a92ccd8ebff74a953d88ee4063c18354a1d837293ccada79bf",
+      "band": 40,
+      "device": "phone",
+      "grid": 9,
+      "kind": "loc",
+      "frames": 2238
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_test_13.npz",
+      "bytes": 45707,
+      "sha256": "c70efbe9c0097d0a2da27c740be74dbfc02a6e91d38807f6ad1892b539649b3e",
+      "band": 40,
+      "device": "phone",
+      "grid": 13,
+      "kind": "test",
+      "frames": 115
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_test_16.npz",
+      "bytes": 21805,
+      "sha256": "e9360dcac4595057cf932c484bd54691d477b2c7b024ca3c151a202bfda9b97a",
+      "band": 40,
+      "device": "phone",
+      "grid": 16,
+      "kind": "test",
+      "frames": 30
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_test_18.npz",
+      "bytes": 78419,
+      "sha256": "98db3c68e3f20bc6feedbb213c8ab8e1a272599b722bd7ade92361f587b77725",
+      "band": 40,
+      "device": "phone",
+      "grid": 18,
+      "kind": "test",
+      "frames": 175
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_test_5.npz",
+      "bytes": 158433,
+      "sha256": "caeefa1500d9f5254d7d856cc2f83bada10cb03fce10efa6e22e0d34f805c88c",
+      "band": 40,
+      "device": "phone",
+      "grid": 5,
+      "kind": "test",
+      "frames": 234
+    },
+    {
+      "path": "bfm_dataset_40MHz/C4/0531_C4_test_6.npz",
+      "bytes": 26394,
+      "sha256": "55764f41af176c3b6d53473a56d5747d616a0d6b98af5112f61f039a259af0cc",
+      "band": 40,
+      "device": "phone",
+      "grid": 6,
+      "kind": "test",
+      "frames": 70
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0722_08_Loc_01.npz",
+      "bytes": 6756162,
+      "sha256": "e421b95485a33d2bc40ec5855ce123621b9dfd28a8ba134a60cdb34d6684bc75",
+      "band": 80,
+      "device": "ipad",
+      "grid": 1,
+      "kind": "loc",
+      "frames": 4022
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0722_08_Loc_02.npz",
+      "bytes": 3451591,
+      "sha256": "c94054f19a23a8326a5589a589625581f8f4f23a5be94c4a6e36f19a43fab8c4",
+      "band": 80,
+      "device": "ipad",
+      "grid": 2,
+      "kind": "loc",
+      "frames": 4167
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0722_08_Loc_03.npz",
+      "bytes": 4539957,
+      "sha256": "e14d4ab67e216b2cb101f63c317983cb90e9618201cbe16d5d2ef9b3164a2e18",
+      "band": 80,
+      "device": "ipad",
+      "grid": 3,
+      "kind": "loc",
+      "frames": 4006
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0722_08_Loc_04.npz",
+      "bytes": 6492459,
+      "sha256": "cfb756b2cf53e1e43a39ecdde434b3440a7719f5158153a9f2e7b13fcde50a81",
+      "band": 80,
+      "device": "ipad",
+      "grid": 4,
+      "kind": "loc",
+      "frames": 4351
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0722_08_Loc_05.npz",
+      "bytes": 7815917,
+      "sha256": "8763c0289bd149c6c412288a448e3adfd91abbbae742ab42ba4b474f676ad9b4",
+      "band": 80,
+      "device": "ipad",
+      "grid": 5,
+      "kind": "loc",
+      "frames": 4232
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_06.npz",
+      "bytes": 11077342,
+      "sha256": "58583c3cb24093df69a7747f8e1c44b187333f8871ba3f10d60121b49224a39d",
+      "band": 80,
+      "device": "ipad",
+      "grid": 6,
+      "kind": "loc",
+      "frames": 4708
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_07.npz",
+      "bytes": 8809765,
+      "sha256": "004ac32d7fdfabc010c576ab697947956ffbf7250636f0ff81a241e03e27bd6f",
+      "band": 80,
+      "device": "ipad",
+      "grid": 7,
+      "kind": "loc",
+      "frames": 4847
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_08.npz",
+      "bytes": 10972188,
+      "sha256": "e5b11b97e4194a92f7f4ddc2176a0aa1c956f152594cdc15585f5128a123158f",
+      "band": 80,
+      "device": "ipad",
+      "grid": 8,
+      "kind": "loc",
+      "frames": 4988
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_09.npz",
+      "bytes": 8210213,
+      "sha256": "dcff414b03be49c3e5f8632db5d9e4b309eeb89707ca8427cedb2623635d74c9",
+      "band": 80,
+      "device": "ipad",
+      "grid": 9,
+      "kind": "loc",
+      "frames": 4702
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_10.npz",
+      "bytes": 6533492,
+      "sha256": "d15b1f4625cd016e23c913fcd6d2c5b89fe36baddf7ac269c7fab722d6cc00c5",
+      "band": 80,
+      "device": "ipad",
+      "grid": 10,
+      "kind": "loc",
+      "frames": 4147
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_11.npz",
+      "bytes": 10768661,
+      "sha256": "501199bfc93414eee93b558dc126c58cbc876ee2e269c0e405c390ff7611fd83",
+      "band": 80,
+      "device": "ipad",
+      "grid": 11,
+      "kind": "loc",
+      "frames": 4612
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_12.npz",
+      "bytes": 13333322,
+      "sha256": "3ac4f8d5674a42e810296d31281fe5776d652a8916d8b0ce0f783254abe2d744",
+      "band": 80,
+      "device": "ipad",
+      "grid": 12,
+      "kind": "loc",
+      "frames": 5239
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_13.npz",
+      "bytes": 12432404,
+      "sha256": "4c180468c23d0141b8cc424b36324b97268a51a3d5cd1f495b36e14519185b48",
+      "band": 80,
+      "device": "ipad",
+      "grid": 13,
+      "kind": "loc",
+      "frames": 5096
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_14.npz",
+      "bytes": 8465877,
+      "sha256": "d7f8e34c89702c16d5ce8098d53be0499d7872b6516f5d856157589b2e60dd86",
+      "band": 80,
+      "device": "ipad",
+      "grid": 14,
+      "kind": "loc",
+      "frames": 4326
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_15.npz",
+      "bytes": 6313291,
+      "sha256": "e1a9440dde401fe569e67f0f54da77cb86f86db778459e54d4af88e6cd638990",
+      "band": 80,
+      "device": "ipad",
+      "grid": 15,
+      "kind": "loc",
+      "frames": 3554
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_16.npz",
+      "bytes": 8248303,
+      "sha256": "8f0116cc576686c32e09f85352d68056f65732fd8d62a610d75e896e53aa170e",
+      "band": 80,
+      "device": "ipad",
+      "grid": 16,
+      "kind": "loc",
+      "frames": 4242
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_17.npz",
+      "bytes": 10575351,
+      "sha256": "0c9887f1b0db812ce4e50a9a92209ab1305f6d02ff34542fb0b655a686ad6e9b",
+      "band": 80,
+      "device": "ipad",
+      "grid": 17,
+      "kind": "loc",
+      "frames": 4352
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_18.npz",
+      "bytes": 8150968,
+      "sha256": "8829e01e7750b36e07c90c4421b336898f0df248a571b1d166e305066ecd8286",
+      "band": 80,
+      "device": "ipad",
+      "grid": 18,
+      "kind": "loc",
+      "frames": 3830
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_19.npz",
+      "bytes": 6754750,
+      "sha256": "03319473dfd18229413ad13c679beecffa7692954c1f1545ef0572e02531bd9a",
+      "band": 80,
+      "device": "ipad",
+      "grid": 19,
+      "kind": "loc",
+      "frames": 3514
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_20.npz",
+      "bytes": 6770871,
+      "sha256": "45a13cc625aee0de6f6c3e864f2be2c5b63337ce0847117032a753458a3bd0ef",
+      "band": 80,
+      "device": "ipad",
+      "grid": 20,
+      "kind": "loc",
+      "frames": 4674
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_21.npz",
+      "bytes": 9160039,
+      "sha256": "0e5e9f44cf4f395e667ff3315cb8cf11d3837737d69f73dd78b583b9d4758e8b",
+      "band": 80,
+      "device": "ipad",
+      "grid": 21,
+      "kind": "loc",
+      "frames": 4207
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_22.npz",
+      "bytes": 8266543,
+      "sha256": "f81a0f24fdc885287b1abcd1a045e825c5d8ff61e2692a1ae92f9722c6132170",
+      "band": 80,
+      "device": "ipad",
+      "grid": 22,
+      "kind": "loc",
+      "frames": 4130
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_23.npz",
+      "bytes": 10642892,
+      "sha256": "fb42007182d3d1c1dee1954cfc9d9a702f51763f33a50d7e62ec06cb8a2cb8dc",
+      "band": 80,
+      "device": "ipad",
+      "grid": 23,
+      "kind": "loc",
+      "frames": 4599
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_24.npz",
+      "bytes": 12167187,
+      "sha256": "add7e1a146e2a9b21859e5e902b16aa9977a857d3e49c24103fb60509b5c4c63",
+      "band": 80,
+      "device": "ipad",
+      "grid": 24,
+      "kind": "loc",
+      "frames": 4410
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_Loc_25.npz",
+      "bytes": 9086076,
+      "sha256": "8cb28ae6a11f553904d5a7f506b472e20d6a3a7db05ee06a3a35d5706761feb0",
+      "band": 80,
+      "device": "ipad",
+      "grid": 25,
+      "kind": "loc",
+      "frames": 3463
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_test_1.npz",
+      "bytes": 121107,
+      "sha256": "b55b3b47bea5feae3df75cc16888fd77d6d07733ddbd3467fdd7c7b62833df1f",
+      "band": 80,
+      "device": "ipad",
+      "grid": 1,
+      "kind": "test",
+      "frames": 206
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_test_13.npz",
+      "bytes": 644913,
+      "sha256": "b674bb9498957c953987947d2af61e1e0c38ac63febe272c13fe0ae5aff968ff",
+      "band": 80,
+      "device": "ipad",
+      "grid": 13,
+      "kind": "test",
+      "frames": 362
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_test_16.npz",
+      "bytes": 706825,
+      "sha256": "864d315367210d3f39746c9b73cf6c462d190653078511ede2b7bb2ceb8398d2",
+      "band": 80,
+      "device": "ipad",
+      "grid": 16,
+      "kind": "test",
+      "frames": 269
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_test_23.npz",
+      "bytes": 940432,
+      "sha256": "dfa0b543fd8ab474cf7dcae0405db7472a574a3e0badeb5cab7333bc06b1616c",
+      "band": 80,
+      "device": "ipad",
+      "grid": 23,
+      "kind": "test",
+      "frames": 330
+    },
+    {
+      "path": "bfm_dataset_80MHz/08/0723_08_test_9.npz",
+      "bytes": 506157,
+      "sha256": "776708e9fdc6092e97cd19b4fa8031bc1ddb30d86b0c47a6be01ac0292308b9c",
+      "band": 80,
+      "device": "ipad",
+      "grid": 9,
+      "kind": "test",
+      "frames": 230
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0723_1C_Loc_01.npz",
+      "bytes": 644832,
+      "sha256": "43e2821df309547b9610bd8786f4c8143d2fd931698c4da3fddc4d022b040b25",
+      "band": 80,
+      "device": "phone",
+      "grid": 1,
+      "kind": "loc",
+      "frames": 3120
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0723_1C_Loc_02.npz",
+      "bytes": 940577,
+      "sha256": "38524944b03edb075df06e79e25905cc38737dd702caefcd02cb69f9989f230f",
+      "band": 80,
+      "device": "phone",
+      "grid": 2,
+      "kind": "loc",
+      "frames": 3251
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0723_1C_Loc_03.npz",
+      "bytes": 1239965,
+      "sha256": "bb796d40cdb42a51869dd1de728d5c0556948b8145c3bb4d9fbefad2f3b95123",
+      "band": 80,
+      "device": "phone",
+      "grid": 3,
+      "kind": "loc",
+      "frames": 3347
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0723_1C_Loc_04.npz",
+      "bytes": 1512801,
+      "sha256": "2b4cb5ec50ad47bcb845cc5a6d4f426a8b8503bbe623a3a924e4316bb8e08c49",
+      "band": 80,
+      "device": "phone",
+      "grid": 4,
+      "kind": "loc",
+      "frames": 4074
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0723_1C_Loc_05.npz",
+      "bytes": 756572,
+      "sha256": "805cb8e1e7531020fe9dd81d16754b520d0049534a1d5837e07ef8e0a4ac56f5",
+      "band": 80,
+      "device": "phone",
+      "grid": 5,
+      "kind": "loc",
+      "frames": 2371
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0723_1C_Loc_10.npz",
+      "bytes": 695094,
+      "sha256": "fb08c04c0ba9327f3159a67e195ebbdfeebec544251a510df27bce7731f8849f",
+      "band": 80,
+      "device": "phone",
+      "grid": 10,
+      "kind": "loc",
+      "frames": 2082
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_06.npz",
+      "bytes": 460261,
+      "sha256": "c9e8efe122014d18c1ceee5d9887701070b06f276f21788cbf6e878bf409f712",
+      "band": 80,
+      "device": "phone",
+      "grid": 6,
+      "kind": "loc",
+      "frames": 2287
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_07.npz",
+      "bytes": 564383,
+      "sha256": "385ddaddeb030e1c4cb0072321c78beaecd07023c10e2f10d95f6284cdd844cd",
+      "band": 80,
+      "device": "phone",
+      "grid": 7,
+      "kind": "loc",
+      "frames": 2316
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_08.npz",
+      "bytes": 660935,
+      "sha256": "4aabba2f6d960423f15e8d23d91f3fb541af8e4cbc8e16f0132185b023443d08",
+      "band": 80,
+      "device": "phone",
+      "grid": 8,
+      "kind": "loc",
+      "frames": 3015
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_09.npz",
+      "bytes": 881710,
+      "sha256": "a61b08045e961acffe0f44f49f8c538a5fe5a7fae45139d54ea58474c24f135b",
+      "band": 80,
+      "device": "phone",
+      "grid": 9,
+      "kind": "loc",
+      "frames": 3079
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_11.npz",
+      "bytes": 547595,
+      "sha256": "491f2f3977fa87c8b2fb190452bb0a766c971eb9640b4dfc35043f7e5efcbbc1",
+      "band": 80,
+      "device": "phone",
+      "grid": 11,
+      "kind": "loc",
+      "frames": 2619
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_12.npz",
+      "bytes": 880300,
+      "sha256": "5b11a4e36ed5114ef4038e7b4756572a8f0160ce7820cc7ca601aec555bbd519",
+      "band": 80,
+      "device": "phone",
+      "grid": 12,
+      "kind": "loc",
+      "frames": 2982
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_13.npz",
+      "bytes": 1026246,
+      "sha256": "fe2d941e37d17f78500958950a35120708d51f3a3f1182bbb744e0428513830b",
+      "band": 80,
+      "device": "phone",
+      "grid": 13,
+      "kind": "loc",
+      "frames": 3481
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_14.npz",
+      "bytes": 1158068,
+      "sha256": "d1a1d34cddb55f6a8e5373f8298f21cf39e6b2eed619b33b9f8b651e872cf18f",
+      "band": 80,
+      "device": "phone",
+      "grid": 14,
+      "kind": "loc",
+      "frames": 3852
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_15.npz",
+      "bytes": 1866309,
+      "sha256": "115f35566e9958698c2566b7b848ee078a02fab85715a001bfbdfc292e417146",
+      "band": 80,
+      "device": "phone",
+      "grid": 15,
+      "kind": "loc",
+      "frames": 3797
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_16.npz",
+      "bytes": 386319,
+      "sha256": "656ededeb5cbb6658f83434d1be8ceca5d6ed7068f73058b5e70055a9902c7b4",
+      "band": 80,
+      "device": "phone",
+      "grid": 16,
+      "kind": "loc",
+      "frames": 1715
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_17.npz",
+      "bytes": 739709,
+      "sha256": "d04467300ed26826f093bc2661aeaad3a1d14da5012b62f659d705505f5c9e9b",
+      "band": 80,
+      "device": "phone",
+      "grid": 17,
+      "kind": "loc",
+      "frames": 2649
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_18.npz",
+      "bytes": 645437,
+      "sha256": "d9be6dbc11d542e29fdba35da3706235891c59f7194a15e54d0b12436df66a68",
+      "band": 80,
+      "device": "phone",
+      "grid": 18,
+      "kind": "loc",
+      "frames": 2289
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_19.npz",
+      "bytes": 925188,
+      "sha256": "44f8830498566d165d30ba71e2a29b2141a65c43cbe0f8d80f68d427b7a4d270",
+      "band": 80,
+      "device": "phone",
+      "grid": 19,
+      "kind": "loc",
+      "frames": 2877
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_20.npz",
+      "bytes": 1216152,
+      "sha256": "743d0d6d5b8901c6a0910781c68d29c807051e6a50e81e848a3c67d1faee9060",
+      "band": 80,
+      "device": "phone",
+      "grid": 20,
+      "kind": "loc",
+      "frames": 3298
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_21.npz",
+      "bytes": 606356,
+      "sha256": "e909e4708e38bf872d82c5ab6268a3bd42f23b8df36e080b235c771688f5151a",
+      "band": 80,
+      "device": "phone",
+      "grid": 21,
+      "kind": "loc",
+      "frames": 2137
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_22.npz",
+      "bytes": 1059386,
+      "sha256": "5e447f7aa7a38646008d709a36d3e3944514ed61edd3cd48e84e08e5163cc7ea",
+      "band": 80,
+      "device": "phone",
+      "grid": 22,
+      "kind": "loc",
+      "frames": 3675
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_23.npz",
+      "bytes": 690857,
+      "sha256": "65e8dd8377a3c30eca5b0081ccd02ea9dc986e04146a46dd96b213319b7a7240",
+      "band": 80,
+      "device": "phone",
+      "grid": 23,
+      "kind": "loc",
+      "frames": 1902
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_24.npz",
+      "bytes": 928596,
+      "sha256": "2741d9c8f3f4b53cb95bf343586b984aa908d65b3985a70eff9d3c2923b21fd0",
+      "band": 80,
+      "device": "phone",
+      "grid": 24,
+      "kind": "loc",
+      "frames": 2163
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_Loc_25.npz",
+      "bytes": 468933,
+      "sha256": "d66fc59764fc925da0ef90bd8b97583ec179be6d975a548d55ee19cdc13a5fda",
+      "band": 80,
+      "device": "phone",
+      "grid": 25,
+      "kind": "loc",
+      "frames": 1552
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_test_02.npz",
+      "bytes": 92986,
+      "sha256": "db86632fd64e1c20c7e037dd8bcad178c66020acb0b6e2f817523102af812666",
+      "band": 80,
+      "device": "phone",
+      "grid": 2,
+      "kind": "test",
+      "frames": 259
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_test_09.npz",
+      "bytes": 127214,
+      "sha256": "d68107c00cdb62bb6b0882095d0be84779176ca0eb27a541544db5ca0a8acb0e",
+      "band": 80,
+      "device": "phone",
+      "grid": 9,
+      "kind": "test",
+      "frames": 157
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_test_11.npz",
+      "bytes": 37332,
+      "sha256": "0bd5dc21e6b1d08ff54c86704af64db3730f88c2b904a6da492687e6bad311dd",
+      "band": 80,
+      "device": "phone",
+      "grid": 11,
+      "kind": "test",
+      "frames": 160
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_test_18.npz",
+      "bytes": 37528,
+      "sha256": "8f2d1644bcb0b61b25caeec9bbc2c3f0eebd742970b97e80d605c2df906fb313",
+      "band": 80,
+      "device": "phone",
+      "grid": 18,
+      "kind": "test",
+      "frames": 93
+    },
+    {
+      "path": "bfm_dataset_80MHz/1C/0724_1C_test_21.npz",
+      "bytes": 61923,
+      "sha256": "a4abce3a455d75851f3b7ce653eb3109fd0dc52dd738821760182f91619d90a6",
+      "band": 80,
+      "device": "phone",
+      "grid": 21,
+      "kind": "test",
+      "frames": 154
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_01.npz",
+      "bytes": 2969067,
+      "sha256": "9a814fbc4db497074f37f7e2ce59f2b6a677912ce1821e107854963b880ef724",
+      "band": 80,
+      "device": "laptop",
+      "grid": 1,
+      "kind": "loc",
+      "frames": 3176
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_02.npz",
+      "bytes": 6712763,
+      "sha256": "d476ee31e21bd9303d10cb6f7a2ca50ee29d672616b759ddf690518c3e1428e2",
+      "band": 80,
+      "device": "laptop",
+      "grid": 2,
+      "kind": "loc",
+      "frames": 4080
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_03.npz",
+      "bytes": 7071555,
+      "sha256": "a18e7bcff2b64460d65fe7f2b4fae597156049f092a18677c642c5cf43167311",
+      "band": 80,
+      "device": "laptop",
+      "grid": 3,
+      "kind": "loc",
+      "frames": 4983
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_04.npz",
+      "bytes": 10648573,
+      "sha256": "0e33b6ef4faa663a3364d98621d6d28346cbe349c99ec6f176fed934b3acd562",
+      "band": 80,
+      "device": "laptop",
+      "grid": 4,
+      "kind": "loc",
+      "frames": 4968
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_05.npz",
+      "bytes": 10343593,
+      "sha256": "62fa183532093f84959f91e2cf4f78bba4c2acdf0144edc4c2335fe6e9353c39",
+      "band": 80,
+      "device": "laptop",
+      "grid": 5,
+      "kind": "loc",
+      "frames": 4379
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_06.npz",
+      "bytes": 4935656,
+      "sha256": "11d64fbbe204a34c1fb631a534ea2c02287577e63ed75e9d29eb3e2e6a515b38",
+      "band": 80,
+      "device": "laptop",
+      "grid": 6,
+      "kind": "loc",
+      "frames": 2871
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_07.npz",
+      "bytes": 4894357,
+      "sha256": "6cd2e812708c35bebd15f2a398367ad9d85d95748fa8bba74c19d6be912814aa",
+      "band": 80,
+      "device": "laptop",
+      "grid": 7,
+      "kind": "loc",
+      "frames": 3252
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_08.npz",
+      "bytes": 7565528,
+      "sha256": "fa9d9e9fff4d6dc46a27aec41c0ebdc6c64b6aa6f5791fc1670ba8da5cf398c4",
+      "band": 80,
+      "device": "laptop",
+      "grid": 8,
+      "kind": "loc",
+      "frames": 4083
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_09.npz",
+      "bytes": 15557952,
+      "sha256": "ea40d37995d163da205222e14e3b367dae56d1ed4a4a7392e4b06da9d7534507",
+      "band": 80,
+      "device": "laptop",
+      "grid": 9,
+      "kind": "loc",
+      "frames": 5536
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_10.npz",
+      "bytes": 10125941,
+      "sha256": "e91d9cc883f50b4caf21f5169c1e0cd8cd9951f98b08881d69b6f71093433f20",
+      "band": 80,
+      "device": "laptop",
+      "grid": 10,
+      "kind": "loc",
+      "frames": 4250
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_11.npz",
+      "bytes": 10573218,
+      "sha256": "a591f94dbba2b5ee8f5ed83b3cbe7de98c9b9640c43ed73dc79308e710ca78fa",
+      "band": 80,
+      "device": "laptop",
+      "grid": 11,
+      "kind": "loc",
+      "frames": 4292
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_12.npz",
+      "bytes": 10904874,
+      "sha256": "f0e57d5dc67220524119cb3f1b31d9bce4236e4980b347e584018bb3f9fdde61",
+      "band": 80,
+      "device": "laptop",
+      "grid": 12,
+      "kind": "loc",
+      "frames": 5232
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_13.npz",
+      "bytes": 5120742,
+      "sha256": "06ff35714945b1764125cf0b1a38cf1c8b701324a00dbb875e7661ab5d7c0a83",
+      "band": 80,
+      "device": "laptop",
+      "grid": 13,
+      "kind": "loc",
+      "frames": 3737
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_14.npz",
+      "bytes": 7072945,
+      "sha256": "0af2c541d6683db6f4ad17fd69ed22d5b1a6a7805eb785f1c4730bc1702ba3f3",
+      "band": 80,
+      "device": "laptop",
+      "grid": 14,
+      "kind": "loc",
+      "frames": 5093
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_15.npz",
+      "bytes": 9981001,
+      "sha256": "6bcc7533f7a88a188904e84720855ada7577481aa4c8987ecc34e5ebfabcdfaa",
+      "band": 80,
+      "device": "laptop",
+      "grid": 15,
+      "kind": "loc",
+      "frames": 5083
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_16.npz",
+      "bytes": 12898896,
+      "sha256": "276e034491f38fbb6afed2819cf013f6e19b25c0900c3eeaf8d1851f864e2409",
+      "band": 80,
+      "device": "laptop",
+      "grid": 16,
+      "kind": "loc",
+      "frames": 5199
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_17.npz",
+      "bytes": 11526254,
+      "sha256": "46e18096bf79736c78ea513f65f7f405286bcae09e054aeda79e2383dde2eb58",
+      "band": 80,
+      "device": "laptop",
+      "grid": 17,
+      "kind": "loc",
+      "frames": 5379
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_18.npz",
+      "bytes": 13150414,
+      "sha256": "d6cc17c9b9e3e2b44d09fb2dcd12da726b125fdc047cb6d96c69cbfac132a922",
+      "band": 80,
+      "device": "laptop",
+      "grid": 18,
+      "kind": "loc",
+      "frames": 5462
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_19.npz",
+      "bytes": 6807650,
+      "sha256": "29035712063f50293676e81b90e778a6398144d32b4b63fc7a95a82cfd660852",
+      "band": 80,
+      "device": "laptop",
+      "grid": 19,
+      "kind": "loc",
+      "frames": 4707
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_20.npz",
+      "bytes": 6668064,
+      "sha256": "3cdc4ffc47745be31fd8d0f0456b87105bd15eed2bdad8e28b9243a2b3895e5d",
+      "band": 80,
+      "device": "laptop",
+      "grid": 20,
+      "kind": "loc",
+      "frames": 4676
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_21.npz",
+      "bytes": 12649890,
+      "sha256": "1feddc86ed355e25ba22de205a72f816cd0036f1e01b1260d07d9a96a5283b8e",
+      "band": 80,
+      "device": "laptop",
+      "grid": 21,
+      "kind": "loc",
+      "frames": 4092
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_22.npz",
+      "bytes": 11138101,
+      "sha256": "035fa88d4aa37292917fe1f1c19ecf564d3cee49e2579b08bd0de0be35833785",
+      "band": 80,
+      "device": "laptop",
+      "grid": 22,
+      "kind": "loc",
+      "frames": 4244
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_23.npz",
+      "bytes": 13183254,
+      "sha256": "f410d14625324b28e5a39cdad4505de7bd50b3004736dcda6b071445095f7e89",
+      "band": 80,
+      "device": "laptop",
+      "grid": 23,
+      "kind": "loc",
+      "frames": 3783
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_24.npz",
+      "bytes": 11080991,
+      "sha256": "65a5f2ed45cb2068f8a9610ebc49636f7a2c87b427fe2774544db98889596f8c",
+      "band": 80,
+      "device": "laptop",
+      "grid": 24,
+      "kind": "loc",
+      "frames": 3706
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_Loc_25.npz",
+      "bytes": 11448086,
+      "sha256": "2dec32ea50df57e25d7ab3618b90a95aee515f1afa124827c90c9089f32e846e",
+      "band": 80,
+      "device": "laptop",
+      "grid": 25,
+      "kind": "loc",
+      "frames": 3619
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_test_13.npz",
+      "bytes": 249219,
+      "sha256": "24807facfe23ab555cf31b494919c77c517e9d4ceb54a7f85baee7a45263b73c",
+      "band": 80,
+      "device": "laptop",
+      "grid": 13,
+      "kind": "test",
+      "frames": 100
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_test_17.npz",
+      "bytes": 407515,
+      "sha256": "7a24344a990e1e8fe3bf64a11ecf1740f6fb34daca5f3c9025b26e082f93aa25",
+      "band": 80,
+      "device": "laptop",
+      "grid": 17,
+      "kind": "test",
+      "frames": 123
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_test_2.npz",
+      "bytes": 380701,
+      "sha256": "7d344b84920cbcfff27bb9a254ff6822753ad0aca3a18e0b26ae8eb141327e08",
+      "band": 80,
+      "device": "laptop",
+      "grid": 2,
+      "kind": "test",
+      "frames": 146
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_test_20.npz",
+      "bytes": 524366,
+      "sha256": "4ca7246b33090651cf79e7f9a4955b7ebb8f5ef48076e42ef102ec60715c3cbf",
+      "band": 80,
+      "device": "laptop",
+      "grid": 20,
+      "kind": "test",
+      "frames": 162
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_test_24.npz",
+      "bytes": 528389,
+      "sha256": "a295f5e8f8b7a78c33ed600b121f017a8b38bf8dd5ddee63bf5e1d6fa91d852f",
+      "band": 80,
+      "device": "laptop",
+      "grid": 24,
+      "kind": "test",
+      "frames": 182
+    },
+    {
+      "path": "bfm_dataset_80MHz/75/0722_75_test_6.npz",
+      "bytes": 595035,
+      "sha256": "1c9b607fa8c87ae218594e2fd2513860643000d477b0991b4bd03f29fa1a9da8",
+      "band": 80,
+      "device": "laptop",
+      "grid": 6,
+      "kind": "test",
+      "frames": 262
+    }
+  ],
+  "models": [
+    {
+      "path": "models/40MHz/global_baseline.safetensors",
+      "bytes": 2500916,
+      "sha256": "b47bb5b7192eb62520257f1c937429233ece78164bb55d6f2bf636ef431a40f0",
+      "band": 40,
+      "target": "all"
+    },
+    {
+      "path": "models/40MHz/adapted_2A.safetensors",
+      "bytes": 2500916,
+      "sha256": "c5f572689a2604414572c0a6fc99776d13ec06238c450aaa9c9299ff2147ed45",
+      "band": 40,
+      "target": "2A"
+    },
+    {
+      "path": "models/40MHz/adapted_75.safetensors",
+      "bytes": 2500916,
+      "sha256": "6034cca64d57e69281d5bf1e6cdb8513e08d3cef2e664a2f2ef586d72f8333a6",
+      "band": 40,
+      "target": "75"
+    },
+    {
+      "path": "models/40MHz/adapted_C4.safetensors",
+      "bytes": 2500916,
+      "sha256": "17198f1f25076d34964107aaf9dcfb4d882a7924f940152c1103b8a74771b01d",
+      "band": 40,
+      "target": "C4"
+    },
+    {
+      "path": "models/80MHz/global_baseline.safetensors",
+      "bytes": 2500916,
+      "sha256": "4cb07bbe0421f53a39023d9bf43b127a21ed53dc20e03ffd52e3998913310cfb",
+      "band": 80,
+      "target": "all"
+    },
+    {
+      "path": "models/80MHz/adapted_08.safetensors",
+      "bytes": 2500916,
+      "sha256": "17ac72b3b1ffe64b794257859c4872fa88cb12a23b82043d3631824c7841b39f",
+      "band": 80,
+      "target": "08"
+    },
+    {
+      "path": "models/80MHz/adapted_1C.safetensors",
+      "bytes": 2500916,
+      "sha256": "7efccee88aa458696af3f3b616b6adf99b514726f64f5236443f01ccc5d613b8",
+      "band": 80,
+      "target": "1C"
+    },
+    {
+      "path": "models/80MHz/adapted_75.safetensors",
+      "bytes": 2500916,
+      "sha256": "102c4a10991b6e9986089ae3758898892121866a6df488677bf801922e17f962",
+      "band": 80,
+      "target": "75"
+    }
+  ]
+}
