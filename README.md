@@ -92,8 +92,7 @@ python tools/repeat.py policies
 Each command fetches its inputs, runs five seeds and writes JSON and CSV summaries under `runs/`. The policy study also produces PNG and PDF figures. [Full reproduction guide →](docs/REPRODUCTION.md)
 
 > [!NOTE]
-> This release covers the technical experiments. The privacy-learning module implements the published objective and demonstrates both update stages. The [representation table](reference/representation.csv) contains paper-reported values. The original probe runner and privacy-trained checkpoints are outside this release. The supplied checkpoints belong to the lighting replay. Participant records and the study interface are excluded.
-
+> This release covers the technical experiments. The privacy-learning module implements the published objective and demonstrates both update stages.
 <a id="tutorial"></a>
 ## 📡 Want to collect your own Wi-Fi feedback?
 
