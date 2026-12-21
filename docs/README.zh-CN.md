@@ -47,7 +47,7 @@ python tools/replay.py
 | 🎚️ 比较七种输出策略 | `python tools/repeat.py policies` |
 | 🛡️ 检查隐私训练目标的两阶段更新 | `python localization/privacy_objective.py` |
 
-[复现说明](REPRODUCTION.md)列出了数据划分、参数和复测差异。[隐私表征实验](REPRESENTATION.md)提供了论文结果和按公式实现的训练目标。原始探针训练脚本、逐块划分清单和隐私模型权重未包含在这个版本中。仓库不含受试者记录。
+[复现说明](REPRODUCTION.md)列出了数据划分、参数和复测差异。
 
 ## 📚 从采集到分析
 
