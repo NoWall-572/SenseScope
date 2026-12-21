@@ -2,7 +2,7 @@
 
 # 🏠 谁能知道你在哪里？
 
-[English](../README.md) · [🤗 Hugging Face 数据集](https://huggingface.co/datasets/NoWall-572/SenseScope-BFM) · [📡 BFI 采集教程](https://github.com/NoWall-572/BFI-Acquisition-Tutorial)
+[English](../README.md) · [🤗 Hugging Face 数据集](https://huggingface.co/datasets/NoWall-572/SenseScope-BFM) · [🗄️ Zenodo 归档](#zenodo) · [📡 BFI 采集教程](https://github.com/NoWall-572/BFI-Acquisition-Tutorial)
 
 一盏走廊灯只需要知道你是否进入照明区域。它有必要知道你站在哪一格，或者把消息发给主人吗？SenseScope 让共享空间里的住户和访客共同选择应用能获得什么结果、谁能接收、授权持续多久。
 
@@ -73,6 +73,18 @@ python tools/representation.py train --band 80 --seeds 42
 第一条命令测试一个全局模型。上表的结果来自三台设备各自微调后的模型。Hugging Face 提供两个频段的全局基线权重，以及 40 MHz 的全局隐私权重，每组 5 个。运行 `python tools/representation.py train` 可训练两个频段的全部五个种子，包括 80 MHz 全局隐私模型和各设备的微调模型。新权重和指标保存在 `runs/representation/train/`。
 
 📖 [完整实验指南](REPRESENTATION.md) · [训练与探针代码](../localization/privacy_objective.py) · [划分与权重清单](../assets/representation.json)
+
+<a id="zenodo"></a>
+## 🗄️ Zenodo 归档
+
+我们为代码和数据分别预留了 Zenodo DOI。**两份归档均待发布，预留编号暂不可用于正式引用。** 现在复现实验可使用下表中的固定版本，并引用 [CHI 论文](../README.md#citation)。
+
+| 实验材料 | 公开版本 | 预留 DOI | 归档许可 |
+|:---|:---|:---|:---|
+| 💻 代码与参考结果 | [GitHub · `246aeb333f96`](https://github.com/NoWall-572/SenseScope/tree/246aeb333f96d0104ea08985790d1118dd7aaaa1265aced2e41bb06d6022b501) | `10.5281/zenodo.25500294` | [Apache-2.0](../LICENSE) |
+| 📡 BFM 采集数据、划分清单与模型权重 | [Hugging Face · `12a69ab57ce2`](https://huggingface.co/datasets/NoWall-572/SenseScope-BFM/tree/12a69ab57ce2fe0997ac6e53941acbc20155c7a9) | `10.5281/zenodo.25500296` | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+
+实验脚本仍会从 Hugging Face 按需下载文件，无需 Zenodo 账号。
 
 ## 📚 从采集到分析
 

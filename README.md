@@ -8,6 +8,7 @@
 
 [![ACM CHI 2027](https://img.shields.io/badge/ACM_CHI_2027-Accepted-146c68?style=flat-square)](#citation)
 [![Hugging Face dataset](https://img.shields.io/badge/🤗_Hugging_Face-544%2C957_frames-ffc857?style=flat-square)](https://huggingface.co/datasets/NoWall-572/SenseScope-BFM)
+[![Zenodo DOIs reserved](https://img.shields.io/badge/Zenodo-DOIs_reserved-385b82?style=flat-square)](#zenodo)
 [![Python](https://img.shields.io/badge/Python-3.12-3776ab?style=flat-square&logo=python&logoColor=white)](requirements.txt)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.8-cc4d38?style=flat-square&logo=pytorch&logoColor=white)](localization/bfm_localization.py)
 [![Code license](https://img.shields.io/badge/Code-Apache_2.0-5455a2?style=flat-square)](LICENSE)
@@ -133,6 +134,18 @@ python tools/representation.py smoke --band 40 --cpu
 Our companion tutorial walks through a Wi-Fi feedback capture setup with commodity equipment. Start there to understand **beamforming feedback information (BFI)** on the air. Come back here to inspect the reconstructed **beamforming feedback matrices (BFMs)**, train a locator and try different release policies. The [format guide](docs/DATA_FORMAT.md) explains what belongs in a recording.
 
 🔐 Work with authorized testbeds and consenting occupants. Device labels describe collection sources. A device score can reflect both hardware and recording conditions. The capability demo enforces decisions in one process and keeps its state in memory.
+
+<a id="zenodo"></a>
+## 🗄️ Zenodo archives
+
+We reserved separate Zenodo DOIs for the software and the data. **Both records are awaiting publication.** To reproduce the experiments now, use the exact versions linked below and cite the [CHI paper](#citation).
+
+| Artifact | Public snapshot | Reserved DOI | Archive license |
+|:---|:---|:---|:---|
+| 💻 Code and reference results | [GitHub · `246aeb333f96`](https://github.com/NoWall-572/SenseScope/tree/246aeb333f96d0104ea08985790d1118dd7aaaa1265aced2e41bb06d6022b501) | `10.5281/zenodo.25500294` | [Apache-2.0](LICENSE) |
+| 📡 BFM recordings, splits and checkpoints | [Hugging Face · `12a69ab57ce2`](https://huggingface.co/datasets/NoWall-572/SenseScope-BFM/tree/12a69ab57ce2fe0997ac6e53941acbc20155c7a9) | `10.5281/zenodo.25500296` | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+
+The [quick start](#quickstart) downloads files directly from Hugging Face. No Zenodo account is needed.
 
 <a id="citation"></a>
 ## 📖 Cite SenseScope
