@@ -12,7 +12,7 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.8-cc4d38?style=flat-square&logo=pytorch&logoColor=white)](localization/bfm_localization.py)
 [![Code license](https://img.shields.io/badge/Code-Apache_2.0-5455a2?style=flat-square)](LICENSE)
 
-[⚡ Quick start](#quickstart) · [🤗 Dataset](#dataset) · [🧪 Experiments](#experiments) · [📡 Capture tutorial](#tutorial) · [📖 Cite](#citation) · [🇨🇳 中文指南](docs/README.zh-CN.md)
+[⚡ Quick start](#quickstart) · [🤗 Dataset](#dataset) · [🧪 Experiments](#experiments) · [🛡️ Device privacy](#privacy) · [📡 Capture tutorial](#tutorial) · [📖 Cite](#citation) · [🇨🇳 中文指南](docs/README.zh-CN.md)
 
 </div>
 
@@ -61,7 +61,7 @@ These are **region balanced accuracies**. Each region contributes equally, even 
 <a id="dataset"></a>
 ## 🤗 The data live on Hugging Face
 
-[**SenseScope-BFM**](https://huggingface.co/datasets/NoWall-572/SenseScope-BFM) contains **178 recordings** and **8 frozen locators**. This repository holds the code and a small file index. Pick the smallest download that fits your experiment.
+[**SenseScope-BFM**](https://huggingface.co/datasets/NoWall-572/SenseScope-BFM) contains **178 recordings**, **8 lighting locators**, **2 split manifests** and **15 global checkpoints for the representation study**. This repository holds the code and a small file index. Pick the smallest download that fits your experiment.
 
 | 🎒 What you want | Command | Payload |
 |:---|:---|---:|
@@ -69,9 +69,12 @@ These are **region balanced accuracies**. Each region contributes equally, even 
 | 💡 Replay only | `python tools/fetch_data.py --subset replay` | 28.62 MB |
 | 📻 Train at 40 MHz | `python tools/fetch_data.py --subset captures --band 40` | 348.13 MB |
 | 📶 Train at 80 MHz | `python tools/fetch_data.py --subset captures --band 80` | 478.29 MB |
-| 🗃️ All captures and checkpoints | `python tools/fetch_data.py --subset all` | 846.43 MB |
+| 🧩 Inspect both split manifests | `python tools/fetch_data.py --subset splits` | 21.3 KB |
+| 🏋️ Train representations in both bands | `python tools/fetch_data.py --subset training` | 826.44 MB |
+| 🔬 Refit probes on archived weights | `python tools/fetch_data.py --subset representation` | 863.95 MB |
+| 🗃️ All recordings, splits and checkpoints | `python tools/fetch_data.py --subset all` | 883.96 MB |
 
-The first run fetches a pinned revision. Later runs reuse verified files in `data/`. Each NPZ preserves complex64 matrices with **122 × 4** or **250 × 4** entries per frame. [Open the schema and split guide →](docs/DATA_FORMAT.md)
+The first run fetches the selected files from pinned revisions. Later runs reuse verified files in `data/`. Each NPZ preserves complex64 matrices with **122 × 4** or **250 × 4** entries per frame. [Open the schema and split guide →](docs/DATA_FORMAT.md)
 
 <a id="experiments"></a>
 ## 🧪 Pick a research question
@@ -80,7 +83,7 @@ The first run fetches a pinned revision. Later runs reuse verified files in `dat
 |:---|:---|
 | 🗺️ Can a locator trained today recognize the same cell in a new session? | [Train and calibrate](localization/train_cross_session.py) · [Evaluate by split](localization/evaluate_models.py) |
 | 🧬 How much device information survives in BFM? | [Five-seed CNN study](tools/repeat.py) · [Reference results](reference/cnn.csv) |
-| 🛡️ How does the privacy objective preserve location information? | [Alternating optimization](localization/privacy_objective.py) · [Protocol and reported results](docs/REPRESENTATION.md) |
+| 🛡️ How does the privacy objective preserve location information? | [Train and probe](tools/representation.py) · [Training code](localization/privacy_objective.py) · [Results](docs/REPRESENTATION.md) |
 | 🎚️ What changes when an app receives probabilities or waits for repeated predictions? | [Seven output policies](experiments/run_release_policy_audit.py) · [Plot the comparison](experiments/plot_release_policy_audit.py) |
 | 🧾 What happens after expiry, withdrawal or budget exhaustion? | [14 policy tests](experiments/test_capability_policy.py) · [Timing benchmark](experiments/benchmark_capability_policy.py) |
 
@@ -91,8 +94,31 @@ python tools/repeat.py policies
 
 Each command fetches its inputs, runs five seeds and writes JSON and CSV summaries under `runs/`. The policy study also produces PNG and PDF figures. [Full reproduction guide →](docs/REPRODUCTION.md)
 
-> [!NOTE]
-> This release covers the technical experiments. The privacy-learning module implements the published objective and demonstrates both update stages.
+<a id="privacy"></a>
+## 🛡️ Can a classifier still tell the devices apart?
+
+Freeze the locator after calibration. Give a classifier the 256 hidden features it uses to predict a cell. Can it identify which of the three devices produced the frame?
+
+| Band | Device balanced accuracy after ordinary calibration | With privacy training | Reduction | Grid macro accuracy |
+|:---|---:|---:|---:|---:|
+| 📻 40 MHz | 77.03% | **50.09%** | **26.94 points** | 81.60% → 80.22% |
+| 📶 80 MHz | 77.37% | **65.27%** | **12.10 points** | 81.10% → 79.88% |
+
+🧮 **Rebuild all eight paper rows** from [ten per-seed records](reference/representation/). This takes only the Python standard library.
+
+```bash
+python tools/representation.py summary
+```
+
+🔬 **Run a new experiment** after installing the dependencies. The first command fits four probes on each of two layers of a frozen global model. The second trains and calibrates new locators for all three targets in a short run on real recordings.
+
+```bash
+python tools/representation.py probe --band 40 --model global_adversarial --seeds 42 --cpu
+python tools/representation.py smoke --band 40 --cpu
+```
+
+[**Explore the full training protocol →**](docs/REPRESENTATION.md) Compare the two feature layers, inspect the fixed splits or run `python tools/representation.py train` for both bands and all five seeds. The 15 archived models cover both global baselines and the 40 MHz global privacy condition. Training exports all global and target-specific weights.
+
 <a id="tutorial"></a>
 ## 📡 Want to collect your own Wi-Fi feedback?
 

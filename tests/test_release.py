@@ -20,7 +20,7 @@ from privacy_objective import penalties
 class ReleaseTests(unittest.TestCase):
     def test_inventory(self):
         rows = select_files("both", "all")
-        self.assertEqual(len({r["path"] for r in rows}), 186)
+        self.assertEqual(len({r["path"] for r in rows}), 203)
         self.assertEqual(len(INDEX["models"]), 8)
         self.assertEqual(sum(r["frames"] for r in INDEX["captures"]), 544957)
         for r in INDEX["captures"]:

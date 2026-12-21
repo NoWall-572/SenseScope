@@ -41,13 +41,38 @@ python tools/replay.py
 | 目标 | 命令 |
 |---|---|
 | 🔎 查看 30 帧真实 BFM | `python tools/fetch_data.py --subset sample` |
-| 📦 下载全部数据和定位权重，约 846 MB | `python tools/fetch_data.py --subset all` |
+| 📦 下载全部记录、划分和权重，约 884 MB | `python tools/fetch_data.py --subset all` |
 | 🗺️ 下载全部文件后重新评估 25 格定位 | `python localization/evaluate_models.py --data-root data --cpu` |
 | 🧪 复现两个频段的五种子 CNN 实验 | `python tools/repeat.py cnn` |
 | 🎚️ 比较七种输出策略 | `python tools/repeat.py policies` |
-| 🛡️ 检查隐私训练目标的两阶段更新 | `python localization/privacy_objective.py` |
+| 🧩 只下载两份划分清单，约 21 KB | `python tools/fetch_data.py --subset splits` |
+| 🛡️ 从原始结果重算论文表格 | `python tools/representation.py summary` |
+| 🧬 评估 15 个已归档的全局定位模型 | `python tools/representation.py evaluate --cpu` |
 
 [复现说明](REPRODUCTION.md)列出了数据划分、参数和复测差异。
+
+## 🛡️ 设备识别率下降了多少？
+
+定位模型完成设备校准后，我们冻结模型，在隐藏层的 256 维特征上分别训练四种设备分类器。下面是每个模型取最强探针、每个种子取三台目标设备的平均值，再对五个种子取平均的结果。
+
+| 频段 | 普通微调后的设备平衡准确率 | 隐私微调后 | 降幅 | 定位宏准确率 |
+|---|---:|---:|---:|---:|
+| 40 MHz | 77.03% | **50.09%** | **26.94 个百分点** | 81.60% → 80.22% |
+| 80 MHz | 77.37% | **65.27%** | **12.10 个百分点** | 81.10% → 79.88% |
+
+🧮 `python tools/representation.py summary` 会读取[十份逐种子记录](../reference/representation/)，核对[论文表格](../reference/representation.csv)的 8 行均值和样本标准差。这个步骤只用 Python 标准库，无需下载 BFM。
+
+🔬 安装依赖后，下面三条命令依次对应重新训练探针、用真实数据做单轮测试、按完整配置训练一个种子。
+
+```bash
+python tools/representation.py probe --band 40 --model global_adversarial --seeds 42 --cpu
+python tools/representation.py smoke --band 40 --cpu
+python tools/representation.py train --band 80 --seeds 42
+```
+
+第一条命令测试一个全局模型。上表的结果来自三台设备各自微调后的模型。Hugging Face 提供两个频段的全局基线权重，以及 40 MHz 的全局隐私权重，每组 5 个。运行 `python tools/representation.py train` 可训练两个频段的全部五个种子，包括 80 MHz 全局隐私模型和各设备的微调模型。新权重和指标保存在 `runs/representation/train/`。
+
+📖 [完整实验指南](REPRESENTATION.md) · [训练与探针代码](../localization/privacy_objective.py) · [划分与权重清单](../assets/representation.json)
 
 ## 📚 从采集到分析
 

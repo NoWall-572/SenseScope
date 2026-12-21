@@ -84,7 +84,20 @@ python experiments/check_feature_isolation.py
 
 Standalone scripts default to `experiments/results/`. The metadata baseline audits collection-side shortcuts. Device and collection context partly co-vary.
 
-## 5. Check the implementation
+## 5. Measure device information in frozen features
+
+```bash
+python tools/representation.py summary
+python tools/representation.py evaluate --band 40 --seeds 42 --cpu
+python tools/representation.py probe --band 40 --model global_adversarial --seeds 42 --cpu
+python tools/representation.py smoke --band 40 --cpu
+```
+
+`summary` rebuilds the eight reported rows from ten per-seed records without downloading captures. `evaluate` loads archived global weights and checks grid accuracy on the final pool. `probe` fits a new four-classifier suite on each of two layers. `smoke` trains and calibrates eight locators on capped pools for one epoch per stage. The outputs live in separate command directories under `runs/representation/`.
+
+For all four conditions, use `python tools/representation.py train`. The [representation guide](REPRESENTATION.md) explains the fixed split, training schedule, checkpoint coverage and aggregation across target devices and seeds.
+
+## 6. Check the implementation
 
 ```bash
 python -m unittest discover -s experiments -v
@@ -94,8 +107,8 @@ python localization/privacy_objective.py
 python experiments/benchmark_capability_policy.py
 ```
 
-The first 14 tests exercise the service contract. Six offline tests cover inventory, split selection, integrity, safe loading and objective arithmetic. The smoke tests use synthetic examples. Timing measurements cover in-process policy operations. See [representation learning](REPRESENTATION.md) for the scope of the privacy-training code.
+The first 14 tests exercise the service contract. Eleven offline tests cover inventory, split integrity and order, safe loading, objective arithmetic and the reported table. The standalone smoke test and objective check use synthetic examples. Timing measurements cover in-process policy operations.
 
-## 6. Work offline
+## 7. Work offline
 
-The downloader accepts `--root PATH`. Pass the same path to `tools/replay.py` and `tools/repeat.py` with `--root`, to the standalone experiment scripts with `--material-root`, or to the locator scripts with `--data-root`. Pre-fetch the required subset and append `--offline` to the download, replay or repeat command. The loader rejects incomplete training sets, so downloading the replay subset alone cannot silently change the training protocol.
+The downloader accepts `--root PATH`. Pass the same path to `tools/replay.py`, `tools/representation.py` and `tools/repeat.py` with `--root`, to the standalone experiment scripts with `--material-root`, or to the locator scripts with `--data-root`. Pre-fetch the required subset and append `--offline` to the download, replay, representation or repeat command. The loader rejects incomplete training sets, so downloading the replay subset alone cannot silently change the training protocol.

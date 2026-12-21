@@ -42,6 +42,22 @@ At 40 MHz, decoded metadata is a string such as `0524_1`. The suffix identifies 
 
 For a custom recording, start with the [BFI acquisition tutorial](https://github.com/NoWall-572/BFI-Acquisition-Tutorial). The tutorial covers capture. This repository starts at reconstructed complex matrices. Use `numpy.savez_compressed` and store one JSON-encoded metadata string per frame. Use a separate directory and `load_records` to explore your data. The published training protocols check file coverage against the release manifest.
 
+<a id="representation-splits"></a>
+## 🧩 Representation splits
+
+Run `python tools/fetch_data.py --subset splits` for both compressed CSV files. Each row in `data/representation/{band}MHz/blocks.csv.gz` assigns one contiguous block to a pool in the [representation protocol](REPRESENTATION.md).
+
+| Field | Meaning |
+|---|---|
+| `source_file` | NPZ path relative to the data root |
+| `block_id` | Zero-based block within that recording |
+| `start`, `stop` | Frame indices in the recording, including `start` and excluding `stop` |
+| `split` | `base_train`, `calibration_pool`, `localization_validation`, `attacker_auxiliary` or `final_test` |
+
+Each block begins at `100 * block_id`. The final block may contain fewer than 100 frames. Preserve CSV order and increasing frame index within each block to reproduce the original order in each pool. The [loader](../localization/representation_data.py) checks that each block occurs once, every independent capture is reserved for final testing and pool sizes match the [index](../assets/representation.json). Device labels 0, 1, 2 correspond to `75, 2A, C4` at 40 MHz and `75, 08, 1C` at 80 MHz.
+
+`data/representation/{band}MHz/{model}/seed_{seed}.safetensors` contains the global locator parameters. The archived conditions are `global_only` at both bandwidths and `global_adversarial` at 40 MHz. Lighting replay uses the separate `data/models/` directory.
+
 ## File integrity
 
-`tools/fetch_data.py` pins the [dataset revision](https://huggingface.co/datasets/NoWall-572/SenseScope-BFM/tree/50f9731133db8172f98f8d60844f10174e3d035f). It checks size and SHA-256 for each selected file. Pass `--offline` to verify the local copy without network access. Files are excluded by Git rules. The SafeTensors checkpoints contain model parameters only.
+`tools/fetch_data.py` pins the [recordings and lighting models](https://huggingface.co/datasets/NoWall-572/SenseScope-BFM/tree/50f9731133db8172f98f8d60844f10174e3d035f) and the [representation files](https://huggingface.co/datasets/NoWall-572/SenseScope-BFM/tree/12a69ab57ce2fe0997ac6e53941acbc20155c7a9/representation) separately. It checks size and SHA-256 for each selected file. Pass `--offline` to verify the local copy without network access. Files are excluded by Git rules. The SafeTensors checkpoints contain model parameters only.

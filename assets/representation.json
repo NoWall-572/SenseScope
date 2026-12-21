@@ -1,0 +1,154 @@
+{
+  "splits": [
+    {
+      "path": "representation/40MHz/blocks.csv.gz",
+      "band": 40,
+      "bytes": 9678,
+      "sha256": "3afc149d050e843a80f577c6340dbca1f3b3e59ab3903d5aaa44fcd82a47eb12",
+      "counts": {
+        "base_train": 158762,
+        "calibration_pool": 27070,
+        "localization_validation": 24494,
+        "attacker_auxiliary": 22780,
+        "final_test": 20426
+      },
+      "blocks": 2580
+    },
+    {
+      "path": "representation/80MHz/blocks.csv.gz",
+      "band": 80,
+      "bytes": 11597,
+      "sha256": "4897a55cf6100ff11f03cfbfdae21fe07e1d3f6ad8b88b15242bc6ec5605b05e",
+      "counts": {
+        "base_train": 182359,
+        "calibration_pool": 30314,
+        "localization_validation": 28226,
+        "attacker_auxiliary": 26836,
+        "final_test": 23690
+      },
+      "blocks": 2956
+    }
+  ],
+  "checkpoints": [
+    {
+      "path": "representation/40MHz/global_only/seed_42.safetensors",
+      "band": 40,
+      "bytes": 2500916,
+      "sha256": "d4116a9fd67fdd75002afded8b065d7cfc31416e36a1976f1ffe666deb77d82c",
+      "model": "global_only",
+      "seed": 42
+    },
+    {
+      "path": "representation/40MHz/global_only/seed_43.safetensors",
+      "band": 40,
+      "bytes": 2500916,
+      "sha256": "38f8e706030176e2993b8c62babc80648cf2996e025248017b7a7cc564938a78",
+      "model": "global_only",
+      "seed": 43
+    },
+    {
+      "path": "representation/40MHz/global_only/seed_44.safetensors",
+      "band": 40,
+      "bytes": 2500916,
+      "sha256": "43b285b1f8bcc7f2ea0268244f864240d673a6b9cdb15767c5336467c2b7527a",
+      "model": "global_only",
+      "seed": 44
+    },
+    {
+      "path": "representation/40MHz/global_only/seed_45.safetensors",
+      "band": 40,
+      "bytes": 2500916,
+      "sha256": "65cfe7aa9844eec05a69b88571440be80be484682c64d71497081bae72b1390c",
+      "model": "global_only",
+      "seed": 45
+    },
+    {
+      "path": "representation/40MHz/global_only/seed_46.safetensors",
+      "band": 40,
+      "bytes": 2500916,
+      "sha256": "d455f44c286d0ff6908f522e493628ff32ac0ca47c9c6dc0c54b7f8985dea4e5",
+      "model": "global_only",
+      "seed": 46
+    },
+    {
+      "path": "representation/40MHz/global_adversarial/seed_42.safetensors",
+      "band": 40,
+      "bytes": 2500916,
+      "sha256": "73d75ec9a1ef73aa9d74b2d95ae88584a4355965c089c29690e17e3b9b76ef1c",
+      "model": "global_adversarial",
+      "seed": 42
+    },
+    {
+      "path": "representation/40MHz/global_adversarial/seed_43.safetensors",
+      "band": 40,
+      "bytes": 2500916,
+      "sha256": "e35c151e4f969e0f178a92ac260e8229eda3ae1c2a93b458b86821f0c50b9372",
+      "model": "global_adversarial",
+      "seed": 43
+    },
+    {
+      "path": "representation/40MHz/global_adversarial/seed_44.safetensors",
+      "band": 40,
+      "bytes": 2500916,
+      "sha256": "43b285b1f8bcc7f2ea0268244f864240d673a6b9cdb15767c5336467c2b7527a",
+      "model": "global_adversarial",
+      "seed": 44
+    },
+    {
+      "path": "representation/40MHz/global_adversarial/seed_45.safetensors",
+      "band": 40,
+      "bytes": 2500916,
+      "sha256": "ccc364d1f9cf90718c38f8812c5fc6fdd37180a4088c676c8e9f95bb26f9fd42",
+      "model": "global_adversarial",
+      "seed": 45
+    },
+    {
+      "path": "representation/40MHz/global_adversarial/seed_46.safetensors",
+      "band": 40,
+      "bytes": 2500916,
+      "sha256": "6c494e5c1b593f497dd822c8e44696c094cefce5732563df543b481fbd80df9b",
+      "model": "global_adversarial",
+      "seed": 46
+    },
+    {
+      "path": "representation/80MHz/global_only/seed_42.safetensors",
+      "band": 80,
+      "bytes": 2500916,
+      "sha256": "d2e1833c1cefbb8d1037cbfb72da58abb6f667d3b4e7dbab6ef4c3e9f00869fe",
+      "model": "global_only",
+      "seed": 42
+    },
+    {
+      "path": "representation/80MHz/global_only/seed_43.safetensors",
+      "band": 80,
+      "bytes": 2500916,
+      "sha256": "76f84738455ea215d96ed7217fc1d1ad0708388a9e6c09b64d63683a2a5888a3",
+      "model": "global_only",
+      "seed": 43
+    },
+    {
+      "path": "representation/80MHz/global_only/seed_44.safetensors",
+      "band": 80,
+      "bytes": 2500916,
+      "sha256": "48f1bb8a62b4b2f92bbabe21db99428529092dae54ec856934d1f400e66995ee",
+      "model": "global_only",
+      "seed": 44
+    },
+    {
+      "path": "representation/80MHz/global_only/seed_45.safetensors",
+      "band": 80,
+      "bytes": 2500916,
+      "sha256": "620c391cb761d569b0aa9b60cdee544c691abe8d266c71ea98427224c12452d1",
+      "model": "global_only",
+      "seed": 45
+    },
+    {
+      "path": "representation/80MHz/global_only/seed_46.safetensors",
+      "band": 80,
+      "bytes": 2500916,
+      "sha256": "fcb650da13801e32183baa56e6ec5a180f0ccf548058dff13242ad3f01ad17d9",
+      "model": "global_only",
+      "seed": 46
+    }
+  ]
+}
